@@ -12,7 +12,7 @@ class TelaCadastroPet extends StatefulWidget {
 
 class _TelaCadastroPetState extends State<TelaCadastroPet> {
   final _formKey = GlobalKey<FormState>();
-  final String _baseUrl = 'http://150.164.247.209:3333';  //SEMPRE MUDAR
+  final String _baseUrl = 'http://192.168.0.10:3333';  //SEMPRE MUDAR
 
   // Controladores e Variáveis de Estado
   bool _isLoading = true;
