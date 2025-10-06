@@ -52,11 +52,3 @@ PetHotel/
 └── └── Telas               # Telas aparentes pro usuário
 ```
 
-## 🔧 Scripts Disponíveis
-
-- `npm run dev` - Inicia o servidor de desenvolvimento
-- `npm run build` - Constrói a aplicação para produção
-- `npm run start` - Inicia o servidor de produção
-- `npm run lint` - Executa o linter (Biome)
-- `npm run format` - Formata o código (Biome)
-
