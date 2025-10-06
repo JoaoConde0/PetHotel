@@ -75,7 +75,7 @@ class _TelaCadastroPetState extends State<TelaCadastroPet> {
       initialDate: DateTime.now(),
       firstDate: DateTime(2020),
       lastDate: DateTime(2030),
-    );
+    );54
     if (picked != null) {
       setState(() {
         final formattedDate = DateFormat('dd/MM/yyyy').format(picked);
